@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="DadQgo80ORagE_XMcO9K">
+    <mxGraphModel dx="1049" dy="389" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-4" parent="1" style="swimlane;swimlaneCorners=1;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;whiteSpace=wrap;" value="As-Is: Flat 20% Discount Process" vertex="1">
+          <mxGeometry height="260" width="480" x="190" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-5" parent="QBSV8nf5t9wnmAAQ1WtH-4" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Pricing" vertex="1">
+          <mxGeometry height="120" width="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-16" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-5" source="QBSV8nf5t9wnmAAQ1WtH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-14" parent="QBSV8nf5t9wnmAAQ1WtH-5" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Start" vertex="1">
+          <mxGeometry height="80" width="80" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-15" parent="QBSV8nf5t9wnmAAQ1WtH-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Apply flat 20% promo to all Mobiles &amp;amp; Laptops" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-6" parent="QBSV8nf5t9wnmAAQ1WtH-4" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="System" vertex="1">
+          <mxGeometry height="120" width="480" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-17" parent="QBSV8nf5t9wnmAAQ1WtH-6" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Publish discounted price live" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-18" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-4" source="QBSV8nf5t9wnmAAQ1WtH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-7" parent="1" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Finance" vertex="1">
+          <mxGeometry height="120" width="480" x="190" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-19" parent="QBSV8nf5t9wnmAAQ1WtH-7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Purchase Electronics SKU below cost" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-13" parent="1" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Customer" vertex="1">
+          <mxGeometry height="120" width="480" x="190" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-24" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-13" source="QBSV8nf5t9wnmAAQ1WtH-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-21" parent="QBSV8nf5t9wnmAAQ1WtH-13" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Month-end audit detects $17K profit leak" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-23" parent="QBSV8nf5t9wnmAAQ1WtH-13" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="End" vertex="1">
+          <mxGeometry height="80" width="80" x="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-20" edge="1" parent="1" source="QBSV8nf5t9wnmAAQ1WtH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-22" edge="1" parent="1" source="QBSV8nf5t9wnmAAQ1WtH-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-25" parent="1" style="swimlane;swimlaneCorners=1;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;whiteSpace=wrap;" value="To-Be: Dynamic Margin-Guardrail Process" vertex="1">
+          <mxGeometry height="585" width="480" x="190" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-26" parent="QBSV8nf5t9wnmAAQ1WtH-25" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Pricing" vertex="1">
+          <mxGeometry height="160" width="480" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-27" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-26" source="QBSV8nf5t9wnmAAQ1WtH-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-28" parent="QBSV8nf5t9wnmAAQ1WtH-26" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="Start" vertex="1">
+          <mxGeometry height="80" width="80" x="50" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-29" parent="QBSV8nf5t9wnmAAQ1WtH-26" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Submit 20% promo campaign" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-30" parent="QBSV8nf5t9wnmAAQ1WtH-25" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="System" vertex="1">
+          <mxGeometry height="165" width="480" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-34" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-30" source="QBSV8nf5t9wnmAAQ1WtH-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-31" parent="QBSV8nf5t9wnmAAQ1WtH-30" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Check SKU Age &amp;amp; Net Margin" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-33" parent="QBSV8nf5t9wnmAAQ1WtH-30" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Net Price - Cost ≥ Min Margin?" vertex="1">
+          <mxGeometry height="80" width="110" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-32" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-25" source="QBSV8nf5t9wnmAAQ1WtH-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-36" parent="QBSV8nf5t9wnmAAQ1WtH-25" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Finance" vertex="1">
+          <mxGeometry height="120" width="480" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-38" parent="QBSV8nf5t9wnmAAQ1WtH-36" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Check SKU Age &amp;amp; Net Margin" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-39" parent="QBSV8nf5t9wnmAAQ1WtH-36" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Net Price - Cost ≥ Min Margin?" vertex="1">
+          <mxGeometry height="80" width="110" x="60" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-44" parent="QBSV8nf5t9wnmAAQ1WtH-36" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="375" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-40" parent="QBSV8nf5t9wnmAAQ1WtH-25" style="swimlane;swimlaneCorners=1;html=1;startSize=20;horizontal=0;" value="Customer" vertex="1">
+          <mxGeometry height="120" width="480" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-49" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-40" source="QBSV8nf5t9wnmAAQ1WtH-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-42" parent="QBSV8nf5t9wnmAAQ1WtH-40" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Check SKU Age &amp;amp; Net Margin" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-48" parent="QBSV8nf5t9wnmAAQ1WtH-40" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="End" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-46" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-25" source="QBSV8nf5t9wnmAAQ1WtH-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QBSV8nf5t9wnmAAQ1WtH-47" edge="1" parent="QBSV8nf5t9wnmAAQ1WtH-25" source="QBSV8nf5t9wnmAAQ1WtH-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.458;entryY=0.167;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="QBSV8nf5t9wnmAAQ1WtH-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
